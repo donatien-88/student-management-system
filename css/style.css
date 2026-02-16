@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+  }
+  
+  .navbar {
+    background: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+  }
+  
+  .menu li {
+    position: relative;
+  }
+  
+  .menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+  }
+  
+  .menu a:hover {
+    background: #34495e;
+  }
+  
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    background: #34495e;
+    top: 100%;
+    min-width: 150px;
+  }
+  
+  .dropdown-menu a {
+    display: block;
+  }
+  
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+  
+  .hero {
+    padding: 60px;
+    text-align: center;
+  }
+  
